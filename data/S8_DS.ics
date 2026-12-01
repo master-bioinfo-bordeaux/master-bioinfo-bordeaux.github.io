@@ -163,3 +163,182 @@ TRANSP:OPAQUE
 END:VEVENT
 END:VCALENDAR
 END:VCALENDAR
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DINUM//Schedule//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:python-datascience-jc-taveau-cm-s3-2027@dinum.fr
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Paris:20270119T090000
+DTEND;TZID=Europe/Paris:20270119T100000
+SUMMARY:Python-DataScience**JEAN CHRISTOPHE TAVEAU**Cours**GrpA2
+LOCATION:Talence::Banalisée@Salle_1
+DESCRIPTION:Python - Data Science (CM) - A2 - JC Taveau | Lieu: Salle banalisée
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:python-datascience-jc-taveau-cm-s5-2027@dinum.fr
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Paris:20270202T090000
+DTEND;TZID=Europe/Paris:20270202T100000
+SUMMARY:Python-DataScience**JEAN CHRISTOPHE TAVEAU**Cours**GrpA2
+LOCATION:Talence::Banalisée@Salle_1
+DESCRIPTION:Python - Data Science (CM) - A2 - JC Taveau | Lieu: Salle banalisée
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:python-datascience-jc-taveau-cm-s7-2027@dinum.fr
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Paris:20270216T090000
+DTEND;TZID=Europe/Paris:20270216T100000
+SUMMARY:Python-DataScience**JEAN CHRISTOPHE TAVEAU**Cours**GrpA2
+LOCATION:Talence::Banalisée@Salle_1
+DESCRIPTION:Python - Data Science (CM) - A2 - JC Taveau | Lieu: Salle banalisée
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:python-datascience-jc-taveau-cm-s9-2027@dinum.fr
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Paris:20270302T090000
+DTEND;TZID=Europe/Paris:20270302T100000
+SUMMARY:Python-DataScience**JEAN CHRISTOPHE TAVEAU**Cours**GrpA2
+LOCATION:Talence::Banalisée@Salle_1
+DESCRIPTION:Python - Data Science (CM) - A2 - JC Taveau | Lieu: Salle banalisée
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:python-datascience-jc-taveau-td-s4-lundi-2027@dinum.fr
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Paris:20270126T090000
+DTEND;TZID=Europe/Paris:20270126T120000
+SUMMARY:Python-DataScience**JEAN CHRISTOPHE TAVEAU**TD**GrpA2
+LOCATION:Talence::Banalisée@Salle_1
+DESCRIPTION:Python - Data Science (TD) - A2 - JC Taveau | Lieu: Salle banalisée
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:python-datascience-jc-taveau-td-s4-mardi-2027@dinum.fr
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Paris:20270127T090000
+DTEND;TZID=Europe/Paris:20270127T120000
+SUMMARY:Python-DataScience**JEAN CHRISTOPHE TAVEAU**TD**GrpA2
+LOCATION:Talence::Banalisée@Salle_1
+DESCRIPTION:Python - Data Science (TD) - A2 - JC Taveau | Lieu: Salle banalisée
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:python-datascience-jc-taveau-td-s6-lundi-2027@dinum.fr
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Paris:20270209T090000
+DTEND;TZID=Europe/Paris:20270209T120000
+SUMMARY:Python-DataScience**JEAN CHRISTOPHE TAVEAU**TD**GrpA2
+LOCATION:Talence::Banalisée@Salle_1
+DESCRIPTION:Python - Data Science (TD) - A2 - JC Taveau | Lieu: Salle banalisée
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:python-datascience-jc-taveau-td-s6-mardi-2027@dinum.fr
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Paris:20270210T090000
+DTEND;TZID=Europe/Paris:20270210T120000
+SUMMARY:Python-DataScience**JEAN CHRISTOPHE TAVEAU**TD**GrpA2
+LOCATION:Talence::Banalisée@Salle_1
+DESCRIPTION:Python - Data Science (TD) - A2 - JC Taveau | Lieu: Salle banalisée
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:python-datascience-jc-taveau-td-s7-lundi-2027@dinum.fr
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Paris:20270216T090000
+DTEND;TZID=Europe/Paris:20270216T120000
+SUMMARY:Python-DataScience**JEAN CHRISTOPHE TAVEAU**TD**GrpA2
+LOCATION:Talence::Banalisée@Salle_1
+DESCRIPTION:Python - Data Science (TD) - A2 - JC Taveau | Lieu: Salle banalisée
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:python-datascience-jc-taveau-td-s7-mardi-2027@dinum.fr
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Paris:20270217T090000
+DTEND;TZID=Europe/Paris:20270217T120000
+SUMMARY:Python-DataScience**JEAN CHRISTOPHE TAVEAU**TD**GrpA2
+LOCATION:Talence::Banalisée@Salle_1
+DESCRIPTION:Python - Data Science (TD) - A2 - JC Taveau | Lieu: Salle banalisée
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:python-datascience-jc-taveau-td-s10-lundi-2027@dinum.fr
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Paris:20270309T090000
+DTEND;TZID=Europe/Paris:20270309T120000
+SUMMARY:Python-DataScience**JEAN CHRISTOPHE TAVEAU**TD**GrpA2
+LOCATION:Talence::Banalisée@Salle_1
+DESCRIPTION:Python - Data Science (TD) - A2 - JC Taveau | Lieu: Salle banalisée
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:python-datascience-jc-taveau-td-s10-mardi-2027@dinum.fr
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Paris:20270310T090000
+DTEND;TZID=Europe/Paris:20270310T120000
+SUMMARY:Python-DataScience**JEAN CHRISTOPHE TAVEAU**TD**GrpA2
+LOCATION:Talence::Banalisée@Salle_1
+DESCRIPTION:Python - Data Science (TD) - A2 - JC Taveau | Lieu: Salle banalisée
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DINUM//Schedule//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:python-datascience-romain-giot-cm-lundi-s1-2027@dinum.fr
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Paris:20270104T090000
+DTEND;TZID=Europe/Paris:20270104T130000
+SUMMARY:Python-DataScience**ROMAIN GIOT**Cours**GrpA2
+LOCATION:Talence::Banalisée@Salle_1
+DESCRIPTION:Python - Data Science (CM) - A2 - Romain Giot | Lieu: Salle banalisée
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:python-datascience-romain-giot-cm-mardi-s1-2027@dinum.fr
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Paris:20270105T090000
+DTEND;TZID=Europe/Paris:20270105T130000
+SUMMARY:Python-DataScience**ROMAIN GIOT**Cours**GrpA2
+LOCATION:Talence::Banalisée@Salle_1
+DESCRIPTION:Python - Data Science (CM) - A2 - Romain Giot | Lieu: Salle banalisée
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:python-datascience-romain-giot-td-s2-lundi-2027@dinum.fr
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Paris:20270111T090000
+DTEND;TZID=Europe/Paris:20270111T120000
+SUMMARY:Python-DataScience**ROMAIN GIOT**TD**GrpA2
+LOCATION:Talence::Banalisée@Salle_1
+DESCRIPTION:Python - Data Science (TD) - A2 - Romain Giot | Lieu: Salle banalisée
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:python-datascience-romain-giot-td-s2-mardi-2027@dinum.fr
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Paris:20270112T090000
+DTEND;TZID=Europe/Paris:20270112T120000
+SUMMARY:Python-DataScience**ROMAIN GIOT**TD**GrpA2
+LOCATION:Talence::Banalisée@Salle_1
+DESCRIPTION:Python - Data Science (TD) - A2 - Romain Giot | Lieu: Salle banalisée
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:python-datascience-romain-giot-td-s3-lundi-2027@dinum.fr
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Paris:20270118T090000
+DTEND;TZID=Europe/Paris:20270118T120000
+SUMMARY:Python-DataScience**ROMAIN GIOT**TD**GrpA2
+LOCATION:Talence::Banalisée@Salle_1
+DESCRIPTION:Python - Data Science (TD) - A2 - Romain Giot | Lieu: Salle
